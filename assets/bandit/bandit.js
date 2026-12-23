@@ -170,7 +170,7 @@ function refresh(){
  }
  resetResult();
 }
-function setBusy(busy){spinning=busy;ui.machine.classList.toggle('spinning',busy);ui.spin.disabled=busy;ui.open.disabled=busy;byId('math-reveal').disabled=busy;ui.spinLabel.textContent=busy?'DREHT …':'START'}
+function setBusy(busy){spinning=busy;ui.machine.classList.toggle('spinning',busy);ui.spin.disabled=busy;ui.open.disabled=busy;byId('math-reveal').disabled=busy;ui.spinLabel.textContent=busy?'Dreht …':'Walzen drehen'}
 async function spin(){
  if(spinning)return;const math=subject==='mathe';const pool=math?[]:eligible();
  const mathOptions=math?mathTaskOptions(mathRanges,mathOperations,mathAllowOverflow):null;
@@ -196,7 +196,7 @@ async function spin(){
  }));
  if(math)mathTask=target;else current=target;displayed=symbols;setBusy(false);resetResult();
  if(jackpot){
-  if(math)mathRoundsSinceJackpot=0;else roundsSinceJackpot=0;byId('instruction').textContent='Drei Sterne! Hurra!';byId('subinstruction').textContent='Drücke START für die nächste Runde.';celebrate();
+  if(math)mathRoundsSinceJackpot=0;else roundsSinceJackpot=0;byId('instruction').textContent='Drei Sterne! Hurra!';byId('subinstruction').textContent='Drücke Walzen drehen für die nächste Runde.';celebrate();
  }else{
   setInstructions();
  }
@@ -208,7 +208,7 @@ function configureSubject(){
  const math=subject==='mathe';
  document.title=(math?'Mathe-Bandit':'Silben-Bandit')+' · Papierstrolch';
  byId('game-title').textContent=math?'Der Mathe-Bandit':'Der Silben-Bandit';
- byId('eyebrow').textContent=math?'Drehe die Walzen. Wie lautet das Ergebnis?':'Drehe die Walzen. Welches Wort entsteht?';
+ byId('eyebrow').textContent=math?'Dreh die Walzen und rechne im Kopf.':'Drehe die Walzen. Welches Wort entsteht?';
  ui.machine.setAttribute('aria-label',math?'Rechenmaschine':'Silbenmaschine');
  byId('about-title').textContent=math?'Wie werden die Aufgaben ausgewählt?':'Wie werden die Wörter ausgewählt?';
  byId('about-deutsch').hidden=math;byId('about-mathe').hidden=!math;

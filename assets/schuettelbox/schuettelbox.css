@@ -128,3 +128,5 @@ dialog strong { display: block; font-weight: 700; color: var(--ink); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto!important; transition: none!important; animation: none!important; }
 }
+.box-stage{background:var(--mint)}
+@media(min-width:900px){.workspace{max-width:760px}.learning-area{display:grid;grid-template-columns:1fr auto;align-items:center;margin-top:24px}.shake-button{margin:0}.keyboard-hint{grid-column:2}}

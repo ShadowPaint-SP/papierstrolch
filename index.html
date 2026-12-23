@@ -1,49 +1,21 @@
 <!doctype html>
 <html lang="de">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#d9eaff">
-  <meta name="description" content="Silben lesen, Rechnen üben, Zahlen zerlegen und eigene Texte farbig markieren. Lernwerkzeuge für die Grundschule, ohne Anmeldung und auch offline.">
-  <title>Papierstrolch · Was liest du?</title>
-  <link rel="icon" href="assets/shared/profilbild.png" type="image/png">
-  <link rel="stylesheet" href="assets/shared/site.css">
-  <link rel="stylesheet" href="assets/home/home.css">
-  <script src="assets/shared/site.js" defer></script>
-  <script src="assets/shared/words.js" defer></script>
-  <script src="assets/home/home.js" defer></script>
-</head>
-<body data-page="home">
-  <header class="page-shell site-header" data-site-header>
-    <nav class="game-nav" data-game-nav aria-label="Lernwerkzeuge"></nav>
-    <a class="teacher" href="buchstabengeburtstag.html">Für Lehrkräfte</a>
-  </header>
-  <main>
-    <section class="exercise" aria-labelledby="home-title">
-      <div class="page-shell stage">
-        <div>
-          <h1 id="home-title">Was liest du?</h1>
-          <p>Dreh die Walzen und lies laut vor.</p>
-          <a href="bandit.html?fach=deutsch">Zum Silben-Bandit</a>
-        </div>
-        <div class="machine">
-          <output id="word" class="reels" aria-label="Lesewort" aria-atomic="true"><span>To</span><span>ma</span><span>te</span></output>
-          <button type="button" aria-controls="word">Walzen drehen</button>
-        </div>
-      </div>
-    </section>
-    <nav class="tools" aria-label="Weitere Lernwerkzeuge">
-      <div class="page-shell">
-        <a href="silbenfarben.html">Silbenfarben</a>
-        <a href="bandit.html?fach=mathe">Mathe-Bandit</a>
-        <a href="schuettelbox.html">Schüttelbox</a>
-        <a href="buchstabengeburtstag.html">Buchstabengeburtstag</a>
-      </div>
-    </nav>
-  </main>
-  <footer class="page-shell">
-    <span>Ohne Anmeldung. Auch offline nutzbar.</span>
-    <span>Grundschrift von Christian Urff, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
-  </footer>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fffefa" />
+    <meta
+      name="description"
+      content="Silben lesen, Rechnen üben, Zahlen zerlegen und eigene Texte farbig markieren. Lernwerkzeuge für die Grundschule, ohne Anmeldung und auch offline."
+    />
+    <title>Papierstrolch · Was liest du?</title>
+    <link rel="icon" href="assets/shared/profilbild.png" type="image/png" />
+    <link rel="stylesheet" href="assets/shared/site.css" />
+    <link rel="stylesheet" href="assets/home/home.css" />
+    <script src="assets/shared/words.js" defer></script>
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body data-page="home">
+    <div id="root"></div>
+  </body>
 </html>
