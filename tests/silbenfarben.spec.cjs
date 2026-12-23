@@ -4,7 +4,7 @@ const path = require('node:path');
 
 test('alternating colors update after each letter without a trailing delimiter', async ({ page }) => {
   await page.goto('/silbenfarben.html');
-  await page.evaluate(() => window.LernbanditSyllables.ready);
+  await page.evaluate(() => window.PapierstrolchSyllables.ready);
   const input = page.getByRole('textbox', { name: 'Dein Text', exact: true });
   await input.fill('To');
   await expect(page.locator('#colored-text .is-colored')).toHaveCount(0);
@@ -13,10 +13,10 @@ test('alternating colors update after each letter without a trailing delimiter',
   await input.pressSequentially('te');
   await expect(page.locator('#colored-text .is-colored')).toHaveText(['ma']);
   await expect(page.locator('#colored-text .is-colored').first()).toHaveCSS('color', 'rgb(194, 62, 50)');
-  await input.fill('Tomate, Esel? Familie! Lernbandit');
-  await expect(page.locator('#colored-text .is-colored')).toHaveText(['ma', 'sel', 'mi', 'ban']);
+  await input.fill('Tomate, Esel? Familie! Papierstrolch');
+  await expect(page.locator('#colored-text .is-colored')).toHaveText(['ma', 'sel', 'mi', 'pier']);
   await input.press('Enter');
-  await expect(page.locator('#colored-text .is-colored')).toHaveText(['ma', 'sel', 'mi', 'ban']);
+  await expect(page.locator('#colored-text .is-colored')).toHaveText(['ma', 'sel', 'mi', 'pier']);
   await input.fill('Igel');
   await expect(page.locator('#colored-text .is-colored')).toHaveText(['gel']);
 });
@@ -79,9 +79,9 @@ test('the tool opens as a local file with the network disabled', async ({ page, 
   const requests = [];
   page.on('request', request => { if (/^https?:/.test(request.url())) requests.push(request.url()); });
   await page.goto(pathToFileURL(path.join(__dirname, '..', 'silbenfarben.html')).href);
-  await page.evaluate(() => window.LernbanditSyllables.ready);
-  await page.getByRole('textbox', { name: 'Dein Text', exact: true }).fill('Lernbandit ');
-  await expect(page.locator('#colored-text .is-colored')).toHaveText(['ban']);
+  await page.evaluate(() => window.PapierstrolchSyllables.ready);
+  await page.getByRole('textbox', { name: 'Dein Text', exact: true }).fill('Papierstrolch ');
+  await expect(page.locator('#colored-text .is-colored')).toHaveText(['pier']);
   await expect(page.locator('#engine-warning')).toBeHidden();
   await expect(page.locator('.game-nav a[aria-current="page"]')).toHaveText('Silbenfarben');
   expect(requests).toEqual([]);

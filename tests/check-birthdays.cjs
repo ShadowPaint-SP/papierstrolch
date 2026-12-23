@@ -1,5 +1,5 @@
 const assert = require('node:assert/strict');
-const { alphabet, emptyPlan, nameLetters, nameProgress, readPlan, validDate } = require('../assets/buchstabengeburtstag-model.js');
+const { alphabet, emptyPlan, nameLetters, nameProgress, readPlan, validDate } = require('../assets/buchstabengeburtstag/buchstabengeburtstag-model.js');
 
 const dates = { E: '2026-09-14', M: '2026-09-02', A: '2026-09-07' };
 assert.deepEqual(nameLetters('eMma'), ['E', 'M', 'A']);

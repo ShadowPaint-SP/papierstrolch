@@ -1,5 +1,5 @@
 // Approved reading syllables take precedence over the automatic German patterns.
-window.LernbanditSyllables = (() => {
+window.PapierstrolchSyllables = (() => {
   const known = new Map(WORD_SOURCE.trim().split(/\s+/).map(entry => {
     const parts = entry.split('-');
     return [parts.join('').toLocaleLowerCase('de'), parts];

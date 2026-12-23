@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const { pathToFileURL } = require('node:url');
 const path = require('node:path');
-const { storageKey } = require('../assets/buchstabengeburtstag-model.js');
+const { storageKey } = require('../assets/buchstabengeburtstag/buchstabengeburtstag-model.js');
 
 const tile = (page, letter) => page.locator(`#letter-bank [data-letter="${letter}"]`);
 const day = (page, date) => page.locator(`[data-date="${date}"] .day-target`);

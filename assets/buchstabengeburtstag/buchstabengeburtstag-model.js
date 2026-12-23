@@ -1,5 +1,6 @@
 (() => {
   const alphabet = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜ', 'ß'];
+  // Keep plans saved before the Papierstrolch rename accessible on the same origin.
   const storageKey = 'lernbandit.buchstabengeburtstag.v1';
   const emptyPlan = () => ({ version: 1, names: [], introductions: {} });
 
@@ -48,5 +49,5 @@
 
   const model = { alphabet, storageKey, emptyPlan, nameLetters, validName, validDate, nameProgress, readPlan };
   if (typeof module === 'object' && module.exports) module.exports = model;
-  else window.LernbanditBirthday = model;
+  else window.PapierstrolchBirthday = model;
 })();

@@ -1,6 +1,6 @@
 (() => {
   const brand = `<a class="brand" href="index.html" aria-label="Papierstrolch Startseite">
-    <img class="brand-mark" src="assets/profilbild.png" width="43" height="43" alt="">
+    <img class="brand-mark" src="assets/shared/profilbild.png" width="43" height="43" alt="">
     <span>Papierstrolch<span class="brand-dot">.</span></span>
   </a>`;
   document.querySelector('[data-site-header]').insertAdjacentHTML('afterbegin', brand);

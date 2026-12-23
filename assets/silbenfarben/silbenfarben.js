@@ -36,7 +36,7 @@
         fragment.append(document.createTextNode(match[0]));
         continue;
       }
-      window.LernbanditSyllables.splitWord(match[0]).forEach((part, index) => {
+      window.PapierstrolchSyllables.splitWord(match[0]).forEach((part, index) => {
         const span = document.createElement('span');
         span.className = 'syllable' + (index % 2 ? ' is-colored' : '');
         span.textContent = part;
@@ -99,7 +99,7 @@
 
   new ResizeObserver(syncGeometry).observe(input);
   document.fonts.ready.then(syncGeometry);
-  window.LernbanditSyllables.ready.then(render, () => {
+  window.PapierstrolchSyllables.ready.then(render, () => {
     document.getElementById('engine-warning').hidden = false;
     render();
   });

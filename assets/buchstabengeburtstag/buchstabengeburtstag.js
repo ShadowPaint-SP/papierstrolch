@@ -1,5 +1,5 @@
 (() => {
-  const { alphabet, storageKey, emptyPlan, validName, validDate, nameProgress, readPlan } = window.LernbanditBirthday;
+  const { alphabet, storageKey, emptyPlan, validName, validDate, nameProgress, readPlan } = window.PapierstrolchBirthday;
   const byId = id => document.getElementById(id);
   const bank = byId('letter-bank');
   const days = byId('calendar-days');
