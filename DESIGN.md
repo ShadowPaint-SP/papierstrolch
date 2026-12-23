@@ -1,25 +1,13 @@
-# Gemeinsamer Einstieg für Lernbandit
+# Gemeinsamer Einstieg für Papierstrolch
 
-Die Startseite führt direkt zu den vier Lernspielen und zum Buchstabengeburtstag-Planer. Die Spiele erscheinen als Ansichten der Maschinen und der Schreibfläche. Der Planer erhält darunter einen breiten Link mit einer Kalendervorschau. Logo und zentrierte Fach-Navigation stehen auf jeder Seite zusammen in der Kopfzeile. Deutsch und Mathe öffnen jeweils ein Untermenü mit den passenden Werkzeugen. Das aktive Fach und das aktive Werkzeug sind markiert. Das Logo führt zur Startseite.
+Auf der Startseite lesen Kinder sofort „To-ma-te“. Mit „Walzen drehen“ erscheint ein anderes dreisilbiges Wort aus dem gemeinsamen Wortschatz. Jede Silbe hat höchstens drei Buchstaben. Der Link „Zum Silben-Bandit“ öffnet das vollständige Spiel mit Einstellungen.
 
-## Gestaltung
+Auf breiten Bildschirmen steht die Leseaufgabe links neben der Maschine, auf dem Handy darüber. Die dunkelblaue Leiste darunter führt zu den anderen vier Werkzeugen. „Für Lehrkräfte“ führt direkt zum Buchstabengeburtstag.
 
-- Papier `#f7f4eb`, Kontur `#292b2b`, Gelb `#FEDE54`, Rot `#df4537`, Petrol `#247c79`, Innenfläche `#fffef8`.
-- Grundschrift für Überschriften, Zahlen und Spielaktionen. Avenir Next mit Trebuchet-Fallback für die Bedienung.
-- Zentrierte Überschrift und Fach-Navigation. Auf dem Desktop vier Vorschauen nebeneinander, auf dem Tablet zwei Spalten, auf dem Handy vier Zeilen mit Vorschau links und Beschreibung rechts.
-- Die Bildsprache kommt von den bestehenden Walzen und der Schüttelbox. Keine zusätzliche Illustration oder automatisch laufende Bewegung.
-
-```text
-Lernbandit.    [Deutsch ▾ | Mathe ▾]    Hilfe / Einstellungen
-
-                    Was spielen wir heute?
-
-   [To | ma | te]     [7 | + | 3]     [●●● | ●●●]     [Die kleine Katze]
-    Silben-Bandit      Mathe-Bandit     Schüttelbox       Silbenfarben
-    Wörter entdecken   Rechnen üben    Zahlen zerlegen   Text schreiben
-```
-
-Der Abgleich mit dem Brief hat zusätzliche Einstiegs-Buttons, Statistiken und Erklärblöcke ausgeschlossen. Die vier Vorschauen sind selbst die Links zu den Werkzeugen. Direktaufrufe, Browser-Zurück und Öffnen in einem weiteren Tab funktionieren ohne eigene Routing-Bibliothek.
+- Hellblaues Punktpapier `#d9eaff`, Tinte `#202e51`, Maschine `#ffdf63`, Taste `#ff8974`.
+- Grundschrift für die Silben, Avenir Next mit Trebuchet als Ersatzschrift für Frage und Bedienung.
+- Die Walzen bewegen sich nur nach einer Eingabe. Bei reduzierter Bewegung wechselt das Wort sofort.
+- Das Profilbild führt auf jeder Seite zurück zum Einstieg. Deutsch und Mathe öffnen die Fachmenüs. Die Werkzeuge behalten ihre eigenen Farben und Einstellungen.
 
 Die Schüttelbox übernimmt die zuletzt abgestimmte Fassung: keine Trennwand, fest mitbewegte Füße, animierte Rollläden vor dem Schütteln und danach, keine Kugelphysik und keine zusätzlichen Hinweistexte oder Zähler. Ihre vorhandenen Lernmodi bleiben erhalten.
 
@@ -29,7 +17,7 @@ Die Schüttelbox übernimmt die zuletzt abgestimmte Fassung: keine Trennwand, fe
 Ein freies Schreibwerkzeug ergänzt die drei Spiele. Es übernimmt Papier `#f7f4eb`, Gelb `#FEDE54`, Kontur `#292b2b`, Petrol `#247c79` und die Innenfläche `#fffef8`. Die Markierung verwendet das dunklere Rot `#c23e32` für gut lesbaren Text auf Weiß. Grundschrift trägt den eingegebenen Text, Avenir Next die Bedienung. Der Text bleibt linksbündig und erhält viel Zeilenabstand.
 
 ```text
-Lernbandit.  [Deutsch ▾ | Mathe ▾]  Einstellungen
+Papierstrolch.  [Deutsch ▾ | Mathe ▾]  Einstellungen
 
                          Silbenfarben
               Schreibe deinen Text. Die Silben färben sich mit.
@@ -55,7 +43,7 @@ Die Fach-Untermenüs verwenden normale Links und aufklappbare Schaltflächen. Ei
 Ein Planungswerkzeug für Lehrkräfte im Deutsch-Menü. Papier `#f7f4eb`, Innenfläche `#fffef8`, Kontur `#292b2b`, Buchstabengelb `#fede54`, Petrol `#247c79` und lesbares Rot `#c23e32` verbinden es mit den vorhandenen Werkzeugen. Grundschrift trägt die Buchstaben, Namen und Monatsüberschrift. Avenir Next trägt Bedienung und Erklärungen. Texte stehen linksbündig, Wochentage und Tageszahlen bilden feste Kalenderachsen.
 
 ```text
-Lernbandit.       [Deutsch | Mathe]         Einstellungen
+Papierstrolch.       [Deutsch | Mathe]         Einstellungen
 
 Buchstabengeburtstag
 Buchstaben einplanen. Namen feiern.

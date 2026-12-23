@@ -67,7 +67,7 @@ test('names celebrate on their last introduction, and dragging, moving and remov
   page.on('pageerror', error => errors.push(error.message));
   await page.setViewportSize({ width: 1280, height: 1000 });
   await page.goto('/');
-  await page.locator('.planner-home-link').click();
+  await page.getByRole('link', { name: 'Buchstabengeburtstag', exact: true }).click();
   await expect(page.locator('.game-nav a[aria-current="page"]')).toHaveText('Buchstabengeburtstag');
   await expect(page.locator('#month-title')).toHaveText('November 2026');
   await addNames(page, 'Emma\nMia\nemma');

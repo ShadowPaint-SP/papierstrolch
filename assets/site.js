@@ -1,7 +1,7 @@
 (() => {
-  const brand = `<a class="brand" href="index.html" aria-label="Lernbandit Startseite">
-    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M6 17c2-8 26-8 28 0l-2 10c-6 5-9-4-12-4s-6 9-12 4L6 17Z" fill="currentColor"/><ellipse cx="13.5" cy="20" rx="3" ry="3.5" fill="#292b2b"/><ellipse cx="26.5" cy="20" rx="3" ry="3.5" fill="#292b2b"/></svg></span>
-    <span>Lernbandit<span class="brand-dot">.</span></span>
+  const brand = `<a class="brand" href="index.html" aria-label="Papierstrolch Startseite">
+    <img class="brand-mark" src="assets/profilbild.png" width="43" height="43" alt="">
+    <span>Papierstrolch<span class="brand-dot">.</span></span>
   </a>`;
   document.querySelector('[data-site-header]').insertAdjacentHTML('afterbegin', brand);
 

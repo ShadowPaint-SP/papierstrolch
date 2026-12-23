@@ -1,8 +1,8 @@
-# Lernbandit
+# Papierstrolch
 
 Fünf Lernwerkzeuge für die Grundschule mit gemeinsamer Startseite, Logo und einer Navigation nach den Fächern Deutsch und Mathe. Die Website läuft ohne Anmeldung, Backend oder externe Abrufe.
 
-[Website öffnen](https://shadowpaint-sp.github.io/lern-bandit/)
+[Website öffnen](https://papierstrolch.drvlabs.de/)
 
 - **Silben-Bandit:** 2092 Wörter mit hinterlegten Lesesilben. Buchstaben, Lautverbindungen und Silbenanzahl lassen sich auswählen. Bei zwei Silben erscheint ein Stern an einer zufälligen Stelle.
 - **Mathe-Bandit:** Plus, Minus und Mal mit kombinierbaren Zahlenbereichen. Das Ergebnis lässt sich aufdecken und wieder verdecken.
@@ -20,7 +20,7 @@ In den beiden Banditen können Drei-Sterne-Treffer zufällig mit 6 % Chance auft
 
 | Datei | Aufgabe |
 | --- | --- |
-| `index.html` | Startseite mit vier Spielvorschauen und einem Link zum Planer |
+| `index.html` | Startseite mit interaktiven Silbenwalzen und Links zu allen fünf Werkzeugen |
 | `bandit.html?fach=deutsch` | Silben-Bandit |
 | `bandit.html?fach=mathe` | Mathe-Bandit |
 | `schuettelbox.html` | Schüttelbox, Startmenge optional über `?n=7` |

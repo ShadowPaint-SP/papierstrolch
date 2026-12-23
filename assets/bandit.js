@@ -206,7 +206,7 @@ ui.spin.addEventListener('click',spin);
 function configureSubject(){
  subject=new URLSearchParams(location.search).get('fach')==='mathe'?'mathe':'deutsch';
  const math=subject==='mathe';
- document.title=(math?'Mathe-Bandit':'Silben-Bandit')+' · Lernbandit';
+ document.title=(math?'Mathe-Bandit':'Silben-Bandit')+' · Papierstrolch';
  byId('game-title').textContent=math?'Der Mathe-Bandit':'Der Silben-Bandit';
  byId('eyebrow').textContent=math?'Drehe die Walzen. Wie lautet das Ergebnis?':'Drehe die Walzen. Welches Wort entsteht?';
  ui.machine.setAttribute('aria-label',math?'Rechenmaschine':'Silbenmaschine');
