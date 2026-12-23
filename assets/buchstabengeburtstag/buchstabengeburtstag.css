@@ -102,3 +102,7 @@
   .calendar-key { padding: 10px; }
   .names-list { grid-template-columns: 1fr; }
 }
+.letter-shelf{background:var(--yellow);padding:16px}.planner-intro h1{font-size:clamp(24px,8vw,56px)}.class-names .add-names{font-size:16px}
+.letter-bank .letter-tile:not(.is-planned,[aria-pressed=true]){background:white}
+.class-names .add-names{background:var(--peach);color:var(--ink);border:2px solid;border-radius:32px;font-weight:850}
+@media(max-width:650px){.month-navigation h2{font-size:17px;width:auto;white-space:normal}}

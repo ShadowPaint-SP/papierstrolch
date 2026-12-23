@@ -6,7 +6,9 @@ test('the landing page links to the learning tools with a shared navigation', as
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Was liest du?');
-  await expect(page.getByRole('navigation', { name: 'Lernwerkzeuge' }).locator('.nav-submenu a')).toHaveCount(5);
+  const links = await page.locator('main a').evaluateAll(nodes => nodes.map(node => node.href));
+  expect(new Set(links).size).toBe(5);
+  expect(links).toHaveLength(5);
   const word = page.getByRole('status', { name: 'Lesewort' });
   await expect(word).toHaveText('Tomate');
   await page.getByRole('button', { name: 'Walzen drehen' }).press('Enter');
@@ -21,8 +23,8 @@ test('the landing page links to the learning tools with a shared navigation', as
   await page.getByRole('button', { name: 'Einstellungen', exact: true }).click();
   await page.locator('#jackpot-enabled').uncheck();
   await page.getByRole('button', { name: 'Übernehmen', exact: true }).click();
-  await page.getByRole('button', { name: 'START', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'START', exact: true })).toBeEnabled();
+  await page.getByRole('button', { name: 'Walzen drehen', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Walzen drehen', exact: true })).toBeEnabled();
   await expect(page.locator('#announcement')).toContainText('Lies von links nach rechts:');
 
   await page.getByRole('button', { name: 'Mathe', exact: true }).click();
@@ -33,8 +35,8 @@ test('the landing page links to the learning tools with a shared navigation', as
   await expect(page.locator('#mathe-settings')).toBeVisible();
   await page.locator('#math-jackpot-enabled').uncheck();
   await page.getByRole('button', { name: 'Übernehmen', exact: true }).click();
-  await page.getByRole('button', { name: 'START', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'START', exact: true })).toBeEnabled();
+  await page.getByRole('button', { name: 'Walzen drehen', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Walzen drehen', exact: true })).toBeEnabled();
   const task = await page.locator('.cell').allTextContents();
   const expected = task[1] === '+' ? Number(task[0]) + Number(task[2]) : task[1] === '−' ? Number(task[0]) - Number(task[2]) : Number(task[0]) * Number(task[2]);
   await page.locator('#math-reveal').click();
@@ -125,8 +127,8 @@ test('math settings offer the twenties range on a narrow screen', async ({ page 
   await expect(page.locator('#math-preview')).toHaveText('Ergebnisse von 0 bis 20.');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.getByRole('button', { name: 'Übernehmen', exact: true }).click();
-  await page.getByRole('button', { name: 'START', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'START', exact: true })).toBeEnabled();
+  await page.getByRole('button', { name: 'Walzen drehen', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Walzen drehen', exact: true })).toBeEnabled();
   const task = await page.locator('.cell').allTextContents();
   expect(Number(task[0])).toBeGreaterThanOrEqual(0);
   expect(Number(task[0])).toBeLessThanOrEqual(20);
@@ -142,7 +144,7 @@ test('all pages fit a narrow phone, and direct game links select the right game'
   await page.setViewportSize({ width: 320, height: 740 });
   for (const url of ['/', '/bandit.html?fach=deutsch', '/bandit.html?fach=mathe', '/schuettelbox.html?n=20', '/silbenfarben.html', '/buchstabengeburtstag.html']) {
     await page.goto(url);
-    await expect(page.getByRole('navigation', { name: 'Lernwerkzeuge' }).locator('.nav-submenu a')).toHaveCount(5);
+    if (url !== '/') await expect(page.getByRole('navigation', { name: 'Lernwerkzeuge' }).locator('.nav-submenu a')).toHaveCount(5);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     if (url.includes('fach=mathe')) await expect(page.locator('#math-reveal')).toBeVisible();
     if (url.includes('schuettelbox')) await expect(page.locator('#quantity')).toHaveValue('20');

@@ -22,7 +22,8 @@ Die fünf HTML-Dateien im Stammordner sind die öffentlichen Einstiegspunkte. Be
 
 | Ordner | Inhalt |
 | --- | --- |
-| [assets/shared/](assets/shared/) | Kopfzeile, Navigation, Grundschrift, Profilbild und gemeinsamer Wortschatz |
+| [src/](src/) | React-Seiten, Navigation, Startseitenwalzen und Silbeneditor |
+| [assets/shared/](assets/shared/) | Gemeinsame Stile, Schriften, Profilbild und Wortschatz |
 | [assets/home/](assets/home/) | Startseite mit interaktiven Silbenwalzen |
 | [assets/bandit/](assets/bandit/) | Silben-Bandit und Mathe-Bandit |
 | [assets/schuettelbox/](assets/schuettelbox/) | Schüttelbox mit Abdeckungen und Mengenwahl |
@@ -34,7 +35,9 @@ Die fünf HTML-Dateien im Stammordner sind die öffentlichen Einstiegspunkte. Be
 
 ## Lokal starten
 
-Alle Seiten und der Ordner `assets/` gehören zusammen. Nach dem Herunterladen lassen sich die HTML-Dateien direkt öffnen und offline benutzen. Die Schrift ist in der gemeinsamen CSS-Datei eingebettet. Die Website benötigt keinen Build.
+Alle Seiten und der Ordner `assets/` gehören zusammen. Nach dem Herunterladen lassen sich die HTML-Dateien direkt öffnen und offline benutzen. Grundschrift ist in CSS eingebettet. Nunito liegt mit der OFL-Lizenz in `assets/shared/`.
+
+Nach Änderungen an React-Komponenten mit `npm ci` die Abhängigkeiten installieren und `npm run build` ausführen. Die erzeugte Datei `assets/app.js` mit einchecken, damit GitHub Pages und die Offline-Version ohne Build laufen. Die JavaScript-Module für Banditen, Schüttelbox und Planer starten nach dem React-Rendering.
 
 Für eine lokale Vorschau über HTTP:
 

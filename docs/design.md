@@ -2,12 +2,12 @@
 
 Auf der Startseite lesen Kinder sofort „To-ma-te“. Mit „Walzen drehen“ erscheint ein anderes dreisilbiges Wort aus dem gemeinsamen Wortschatz. Jede Silbe hat höchstens drei Buchstaben. Der Link „Zum Silben-Bandit“ öffnet das vollständige Spiel mit Einstellungen.
 
-Auf breiten Bildschirmen steht die Leseaufgabe links neben der Maschine, auf dem Handy darüber. Die dunkelblaue Leiste darunter führt zu den anderen vier Werkzeugen. „Für Lehrkräfte“ führt direkt zum Buchstabengeburtstag.
+Auf breiten Bildschirmen steht die Leseaufgabe links neben der Maschine, auf dem Handy darüber. Vier gezeichnete Symbole darunter führen direkt zu den übrigen Werkzeugen. Jedes Ziel erscheint einmal.
 
-- Hellblaues Punktpapier `#d9eaff`, Tinte `#202e51`, Maschine `#ffdf63`, Taste `#ff8974`.
-- Grundschrift für die Silben, Avenir Next mit Trebuchet als Ersatzschrift für Frage und Bedienung.
+- Punktpapier `#fffefa`, Tinte `#26334a`, Mint `#9ce0c7`, Maschine `#ffdf63`, Taste `#ff8974`.
+- Grundschrift für die Silben, Nunito für Frage und Bedienung.
 - Die Walzen bewegen sich nur nach einer Eingabe. Bei reduzierter Bewegung wechselt das Wort sofort.
-- Das Profilbild führt auf jeder Seite zurück zum Einstieg. Deutsch und Mathe öffnen die Fachmenüs. Die Werkzeuge behalten ihre eigenen Farben und Einstellungen.
+- Das Profilbild führt auf jeder Seite zurück zum Einstieg. Auf den Werkzeugseiten öffnen Deutsch und Mathe die Fachmenüs. Die Werkzeuge behalten ihre eigenen Farben und Einstellungen.
 
 ## Navigation
 
