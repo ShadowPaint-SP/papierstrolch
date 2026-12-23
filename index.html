@@ -3,56 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f4eb">
+  <meta name="theme-color" content="#d9eaff">
   <meta name="description" content="Silben lesen, Rechnen üben, Zahlen zerlegen und eigene Texte farbig markieren. Lernwerkzeuge für die Grundschule, ohne Anmeldung und auch offline.">
-  <title>Lernbandit · Such dir ein Spiel aus</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/site.css?v=4">
-  <script src="assets/site.js?v=4" defer></script>
+  <title>Papierstrolch · Was liest du?</title>
+  <link rel="icon" href="assets/shared/profilbild.png" type="image/png">
+  <link rel="stylesheet" href="assets/shared/site.css">
+  <link rel="stylesheet" href="assets/home/home.css">
+  <script src="assets/shared/site.js" defer></script>
+  <script src="assets/shared/words.js" defer></script>
+  <script src="assets/home/home.js" defer></script>
 </head>
 <body data-page="home">
-  <div class="page-shell">
-    <header class="site-header" data-site-header>
-    <nav class="game-nav" data-game-nav aria-label="Lernwerkzeuge"></nav></header>
-
-    <main>
-      <section class="intro home-intro" aria-labelledby="home-title">
-        <h1 id="home-title">Was spielen wir heute?</h1>
-        <p>Wörter lesen, Rechnen üben oder Zahlen zerlegen. Du entscheidest.</p>
-      </section>
-      <section class="game-grid" aria-label="Lernspiel auswählen">
-        <a class="game-choice" href="bandit.html?fach=deutsch" aria-labelledby="silben-title">
-          <div class="mini-machine" aria-hidden="true"><div class="mini-reels"><span>To</span><span>ma</span><span>te</span></div><div class="mini-button"></div></div>
-          <h2 id="silben-title">Silben-Bandit</h2>
-          <p>Dreh die Walzen und lies das Wort Silbe für Silbe.</p>
-          <span class="play-link">Wörter entdecken</span>
-        </a>
-        <a class="game-choice" href="bandit.html?fach=mathe" aria-labelledby="mathe-title">
-          <div class="mini-machine" aria-hidden="true"><div class="mini-reels"><span>7</span><span>+</span><span>3</span></div><div class="mini-button"></div></div>
-          <h2 id="mathe-title">Mathe-Bandit</h2>
-          <p>Dreh eine Aufgabe. Rechne und decke die Lösung auf.</p>
-          <span class="play-link">Rechnen üben</span>
-        </a>
-        <a class="game-choice" href="schuettelbox.html" aria-labelledby="box-title">
-          <div class="mini-machine" aria-hidden="true"><div class="mini-box"><span class="mini-ball-group"><i></i><i></i><i></i><i></i></span><span class="mini-ball-group"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><span class="mini-equation">4 + 6 = 10</span></div>
-          <h2 id="box-title">Schüttelbox</h2>
-          <p>Schüttle die Kugeln und finde die versteckte Zahl.</p>
-          <span class="play-link">Zahlen zerlegen</span>
-        </a>
-        <a class="game-choice" href="silbenfarben.html" aria-labelledby="colors-title">
-          <div class="mini-machine" aria-hidden="true"><div class="mini-writing"><p>Die klei<span>ne</span></p><p>Kat<span>ze</span> spielt</p><p>im Gar<span>ten</span>.</p></div></div>
-          <h2 id="colors-title">Silbenfarben</h2>
-          <p>Schreib deinen eigenen Text. Lies ihn mit farbigen Silben.</p>
-          <span class="play-link">Text schreiben</span>
-        </a>
-      </section>
-      <a class="planner-home-link" href="buchstabengeburtstag.html">
-        <span class="mini-calendar" aria-hidden="true"><span>A</span><span>M</span><span>E</span><b>✦ Emma</b></span>
-        <span><strong>Buchstabengeburtstag</strong><span>Plane die Einführung der Buchstaben und entdecke die Geburtstage deiner Klasse.</span></span>
-      </a>
-      <p class="home-note">Für die Grundschule, im Klassenzimmer und zu Hause.</p>
-    </main>
-    <footer class="site-footer"><span>Ohne Anmeldung. Auch offline nutzbar.</span><span>Grundschrift von Christian Urff, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span></footer>
-  </div>
+  <header class="page-shell site-header" data-site-header>
+    <nav class="game-nav" data-game-nav aria-label="Lernwerkzeuge"></nav>
+    <a class="teacher" href="buchstabengeburtstag.html">Für Lehrkräfte</a>
+  </header>
+  <main>
+    <section class="exercise" aria-labelledby="home-title">
+      <div class="page-shell stage">
+        <div>
+          <h1 id="home-title">Was liest du?</h1>
+          <p>Dreh die Walzen und lies laut vor.</p>
+          <a href="bandit.html?fach=deutsch">Zum Silben-Bandit</a>
+        </div>
+        <div class="machine">
+          <output id="word" class="reels" aria-label="Lesewort" aria-atomic="true"><span>To</span><span>ma</span><span>te</span></output>
+          <button type="button" aria-controls="word">Walzen drehen</button>
+        </div>
+      </div>
+    </section>
+    <nav class="tools" aria-label="Weitere Lernwerkzeuge">
+      <div class="page-shell">
+        <a href="silbenfarben.html">Silbenfarben</a>
+        <a href="bandit.html?fach=mathe">Mathe-Bandit</a>
+        <a href="schuettelbox.html">Schüttelbox</a>
+        <a href="buchstabengeburtstag.html">Buchstabengeburtstag</a>
+      </div>
+    </nav>
+  </main>
+  <footer class="page-shell">
+    <span>Ohne Anmeldung. Auch offline nutzbar.</span>
+    <span>Grundschrift von Christian Urff, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
+  </footer>
 </body>
 </html>

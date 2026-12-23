@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const { pathToFileURL } = require('node:url');
 const path = require('node:path');
-const { storageKey } = require('../assets/buchstabengeburtstag-model.js');
+const { storageKey } = require('../assets/buchstabengeburtstag/buchstabengeburtstag-model.js');
 
 const tile = (page, letter) => page.locator(`#letter-bank [data-letter="${letter}"]`);
 const day = (page, date) => page.locator(`[data-date="${date}"] .day-target`);
@@ -67,7 +67,7 @@ test('names celebrate on their last introduction, and dragging, moving and remov
   page.on('pageerror', error => errors.push(error.message));
   await page.setViewportSize({ width: 1280, height: 1000 });
   await page.goto('/');
-  await page.locator('.planner-home-link').click();
+  await page.getByRole('link', { name: 'Buchstabengeburtstag', exact: true }).click();
   await expect(page.locator('.game-nav a[aria-current="page"]')).toHaveText('Buchstabengeburtstag');
   await expect(page.locator('#month-title')).toHaveText('November 2026');
   await addNames(page, 'Emma\nMia\nemma');
